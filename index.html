@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Meu Portfólio - Samira Nogueira</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+    <button id="tema-btn">🌙 Modo Escuro"</button>
+      <ul class="menu">
+        <li><a href="#sobre">Sobre mim</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="sobre">
+      <h2>Sobre mim</h2>
+      <p> Cidade: São Paulo – SP
+📧e-mail: snf2712@gmail.com | 📱CEL: (13) 99200-8672
+🔗 linkedin.com/in/samira-nogueira-272440208 </p>
+      <p> Oi! Sou a Samira Nogueira, tenho 23 anos e estou no terceiro período do curso de Engenharia de Software, com previsão de conclusão em 2028.</p>
+      <p> Escolhi essa área porque a tecnologia me encanta e adoro aprender coisas novas. Aqui você vai encontrar meus projetos, onde coloco em prática o que venho aprendendo e também exploro minhas ideias e interesses no mundo da programação.</p>
+    </section>
+
+    <section id="formacao">
+      <h2>Formação</h2>
+      <ul>
+        <li>Ensino médio completo em 2019 - Laurinda Cardoso de Mello Freire </li>
+        <li>Curso: formada em técnico de radiologia em 2022. - EACON </li>
+        <li> Atualmente cursando Engenharia de Software - UNINTER</li>
+        <li>Idiomas: Português (nativo), Inglês (básico), Espanhol (básico) </li>
+      </ul>
+    </section>
+
+    <section id="portfolio">
+      <h2>Portfólio</h2>
+      <p>Aqui estão alguns exemplos de trabalhos desenvolvidos:</p>
+      <ul>
+        <li><a href="#">Fundamentos de Infraestrutura de TI -
+Análise da hierarquia de memória (cache L1/L2 e RAM) e cálculos de tempo médio de acesso.
+Estudo comparativo de configurações de RAID para servidor, avaliando custo-benefício e redundância. </a></li>
+        <li><a href="#">Projeto 2 - Engenharia de Requisitos – Sistema para Cafeteria
+Levantamento de requisitos funcionais e não funcionais para automatizar pedidos e estoque.
+Definição de escopo, análise de riscos e proposta de sistema com relatórios, alertas de estoque baixo e suporte multi-dispositivo.</a></li>
+        <li><a href="#">Banco de Dados – Clínica Médica e Livraria
+Criação de modelo entidade-relacionamento (MER) com entidades, relacionamentos, cardinalidades, chaves primárias e estrangeiras.
+Implementação de banco de dados no MySQL Workbench, com criação de tabelas, chaves e consultas SQL (joins, group by, contagens e relatórios).</a></li> 
+     </ul>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <form id="contatoForm">
+        <label for="nome"> Seu Nome:</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+
+        <label for="email">Seu e-mail:</label>
+        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com">
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem..."></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+
+      <p id="mensagemSucesso" class="oculto">Mensagem enviada com sucesso!</p>
+    </section>
+
+  </main>
+  <footer>
+    <p>&copy; 2025 - Desenvolvido por Samira Nogueira</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
